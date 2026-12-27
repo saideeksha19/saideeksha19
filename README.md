@@ -1,236 +1,98 @@
-<div align="center">
+# Hi, I'm Sai Deeksha D. 👋
 
-# ✦ Hey, I'm Sai Deeksha D
+### AI & ML Enthusiast | Full-Stack Developer | CSE Student '27
 
-### AI/ML Engineer in the Making · Full-Stack Developer · AI Explorer
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about building meaningful technology that addresses real-world challenges.
 
-<br>
+I enjoy developing full-stack applications, exploring intelligent systems, experimenting with machine learning, and transforming ideas into practical solutions.
 
-> ### Building at the intersection of Intelligence, Engineering & Imagination.
-
-### I build software that thinks, adapts, and solves.
-
-</div>
+**Turning Ideas into Intelligent Solutions and Solutions into Impact.**
 
 ---
 
-# 🧠 About Me
+## 🚀 Featured Projects
 
-I'm an aspiring **AI/ML-focused Software Engineer** passionate about turning ideas into intelligent, usable products.
-
-I explore the space where **Artificial Intelligence meets Software Engineering** — building applications that can **understand, analyze, assist, and interact**.
-
-I'm especially interested in:
-
-**Generative AI** · **Machine Learning** · **LLMs** · **AI Engineering** · **Full-Stack Development** · **Intelligent Systems**
-
-> *I believe technology becomes meaningful when intelligence meets imagination.*
-
----
-
-# ⚡ My Philosophy
-
-<div align="center">
-
-### Question → Experiment → Build → Break → Learn → Rebuild
-
-</div>
-
-I’m constantly exploring the space between:
-
-> **"This could be useful."**
-
-and
-
-> **"Let's actually build it."**
-
-> *Where curiosity meets code, and code meets intelligence.*
+| Project                                                      | Description                                                                         |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| [LatticeLink](https://github.com/saideeksha19/LatticeLink)   | A collaboration platform exploring secure communication and cryptographic concepts. |
+| [EcoStream 3D](https://github.com/saideeksha19/ecostream-3d) | An interactive 3D project focused on environmental awareness.                       |
+| [Raksha AI](https://github.com/saideeksha19/raksha-ai)       | An AI-focused application addressing a practical problem.                           |
+| [AeroBlind-AI](https://github.com/saideeksha19/AeroBlind-AI) | A machine learning project featuring documented experimental results.               |
+| [PayPilot](https://github.com/saideeksha19/PayPilot)         | A full-stack application with automated testing.                                    |
+| [Lumo Plus](https://github.com/saideeksha19/lumo-plus)       | A productivity-focused application with an interactive user experience.             |
 
 ---
 
-# 💻 Tech Stack
+## 🛠️ Technical Skills
 
-### 🧩 Languages
+**Programming & Databases**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,mysql" />
-</p>
+- Python, SQL
 
-### 🤖 AI & Machine Learning
+**Frontend Development**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn" />
-</p>
+- HTML, CSS, React, Next.js, Tailwind CSS
 
-**Machine Learning** · **Generative AI** · **LLMs** · **Hugging Face Transformers** · **Google Gemini**
+**Backend Development**
 
-### 🎨 Frontend
+- Flask, FastAPI, Node.js
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs" />
-</p>
+**AI & Machine Learning**
 
-**React** · **Next.js** · **Vite** · **Tailwind CSS** · **Framer Motion** · **React Three Fiber**
+- Machine Learning Fundamentals
+- Generative AI Fundamentals
+- Large Language Models
+- Data Analysis
 
-### ⚙️ Backend & APIs
+**Tools & Platforms**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
-</p>
-
-**REST APIs** · **Backend Systems** · **API Integration**
-
-### 📊 Data & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-**NumPy** · **Pandas** · **Matplotlib** · **MongoDB** · **Mongoose** · **MySQL**
-
-### 🔐 Security
-
-**OWASP** · **Secure Coding** · **Vulnerability Detection** · **AI Security Analysis**
-
-### 🛠️ Developer Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,figma" />
-</p>
-
-**GitHub Actions** · **Development Workflows** · **Deployment**
+- Git, GitHub, VS Code, SQLite
 
 ---
 
-# ✨ What I Like Building
+## 🎓 Education
 
-<table>
-<tr>
+**Bachelor of Engineering – Computer Science and Engineering (AI & ML)**
 
-<td width="33%" align="center">
+Dr. T. Thimmaiah Institute of Technology
 
-### 🧠 AI that understands
-
-Turning data, models, and LLMs into intelligent applications.
-
-</td>
-
-<td width="33%" align="center">
-
-### ✨ Interfaces that feel alive
-
-Creating interactive and thoughtful digital experiences.
-
-</td>
-
-<td width="33%" align="center">
-
-### ⚙️ Systems that solve
-
-Building practical software for real-world problems.
-
-</td>
-
-</tr>
-</table>
+- Expected Graduation: 2027
+- CGPA: 8.55 / 10 (through 6th semester)
 
 ---
 
-# 🚀 Featured Projects
+## 🏆 Achievements & Experience
 
-## 💻 AI Code Explainer
-
-> An AI-powered application that helps developers understand and explain code using intelligent analysis.
-
-**React** · **TypeScript** · **Vite** · **Gemini API**
-
----
-
-## 🛡️ CyberShield AI
-
-> An intelligent security dashboard for vulnerability analysis, security insights, and secure software development.
-
-**Security** · **Vulnerability Analysis** · **Full-Stack**
-
-
-
-# 🔭 Currently Exploring
-
-- 🤖 **Generative AI Systems**
-- 🧠 **LLM-powered Applications**
-- ⚙️ **AI Engineering**
-- 🚀 **Intelligent Software Products**
-- 🔐 **AI & Cybersecurity**
-- ✨ **Interactive Web Experiences**
+- **Special Mention** – IEEE Global Hackathon 2026, OneAquaHealth / EcoStream 3D.
+- **Second Prize** – LatticeLink.
+- **Top 50** – DSH Hacks V2, CareTwin AI.
+- **Aspire Leaders Program** – Successfully completed Cohort 4.
+- Internship experience across AI, Data Analytics, Cybersecurity, Full-Stack Development and UI/UX Design.
 
 ---
 
-# 📊 GitHub Stats
+## 💡 Areas of Interest
 
-<div align="center">
-
-<img
-  src="https://github-readme-stats.shion.dev/api?username=saideeksha19&theme=graywhite&hide_border=true&include_all_commits=false&count_private=false"
-  height="170"
-  alt="Sai Deeksha's GitHub Stats"
-/>
-
-<br/>
-
-<img
-  src="https://streak-stats.demolab.com/?user=saideeksha19&theme=graywhite&hide_border=true"
-  height="170"
-  alt="GitHub Streak"
-/>
-
-<br/>
-
-<img
-  src="https://github-readme-stats.shion.dev/api/top-langs/?username=saideeksha19&theme=graywhite&hide_border=true&include_all_commits=false&count_private=false&layout=compact"
-  height="170"
-  alt="Top Languages"
-/>
-
-</div>
+- Artificial Intelligence and Machine Learning
+- Generative AI and Intelligent Systems
+- Full-Stack Application Development
+- Data-Driven Problem Solving
+- Building technology for real-world impact
 
 ---
 
-# 🌱 Beyond the Code
+## 🌐 Connect With Me
 
-I'm driven by curiosity and the idea that technology should be more than just functional.
+\<p align="center">   \<a href="[https://www.linkedin.com/in/saideeksha-d-a033672a5/](https://www.linkedin.com/in/saideeksha-d-a033672a5/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://devpost.com/saideekshad19](https://devpost.com/saideekshad19)">     \<img src="[https://img.shields.io/badge/Devpost-Projects%20%26%20Hackathons-003E54?style=for-the-badge&logo=devpost&logoColor=white](https://img.shields.io/badge/Devpost-Projects%20%26%20Hackathons-003E54?style=for-the-badge\&logo=devpost\&logoColor=white)" alt="Devpost"/>   \</a>   \<a href="[https://github.com/saideeksha19](https://github.com/saideeksha19)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
 
-I want to build systems that are:
+\<p align="center">   \<a href="mailto\:saideekshad19\@gmail.com">✉️ saideekshad19\@gmail.com\</a> \</p>
 
-> **Intelligent. Useful. Creative. Secure. Meaningful.**
-
-### Still learning.  
-### Still building.  
-### Still curious. ✨
+\<p align="center">
+&#x20; Open to collaboration, internships and opportunities in AI/ML and software development.
+\</p>
 
 ---
 
-# 🤝 Let's Connect
-
-<p align="center">
-
-<a href="https://linkedin.com/in/sai-deeksha-d-a033672a5">
-  <img src="https://img.shields.io/badge/LinkedIn-Sai%20Deeksha%20D-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:saideekshad19@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/saideeksha19">
-  <img src="https://img.shields.io/badge/GitHub-saideeksha19-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### ✦ Where curiosity meets code, and code meets intelligence.
-
-</div>
+\<p align="center">
+&#x20; \<i>Rooted in curiosity. Growing through challenges. Creating with purpose.\</i>
+\</p>
