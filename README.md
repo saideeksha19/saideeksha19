@@ -1,10 +1,11 @@
+
 # Hi, I'm Sai Deeksha D
 
-### AI & ML Enthusiast | Full-Stack Developer | CSE Student '27
+### AI and ML Enthusiast | Full-Stack Developer | CSE (AI and ML) Student '27
 
-I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about building meaningful technology that addresses real-world challenges.
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Dr. T. Thimmaiah Institute of Technology.
 
-I enjoy developing full-stack applications, exploring intelligent systems, experimenting with machine learning, and transforming ideas into practical solutions.
+I enjoy building full-stack applications, exploring machine learning and intelligent systems, and developing practical technology solutions. I am particularly interested in applying AI to real-world challenges through thoughtful engineering and continuous learning.
 
 **Turning Ideas into Intelligent Solutions and Solutions into Impact.**
 
@@ -12,80 +13,64 @@ I enjoy developing full-stack applications, exploring intelligent systems, exper
 
 ## 🚀 Featured Projects
 
-| Project                                                      | Description                                                                         |
-| ------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
-| [LatticeLink](https://github.com/saideeksha19/LatticeLink)   | A collaboration platform exploring secure communication and cryptographic concepts. |
-| [EcoStream 3D](https://github.com/saideeksha19/ecostream-3d) | An interactive 3D project focused on environmental awareness.                       |
-| [Raksha AI](https://github.com/saideeksha19/raksha-ai)       | An AI-focused application addressing a practical problem.                           |
-| [AeroBlind-AI](https://github.com/saideeksha19/AeroBlind-AI) | A machine learning project featuring documented experimental results.               |
-| [PayPilot](https://github.com/saideeksha19/PayPilot)         | A full-stack application with automated testing.                                    |
-| [Lumo Plus](https://github.com/saideeksha19/lumo-plus)       | A productivity-focused application with an interactive user experience.             |
+| Project | Description |
+|---|---|
+| [LatticeLink](https://github.com/saideeksha19/LatticeLink) | A collaboration platform exploring cryptographic workflows and secure communication concepts. |
+| [EcoStream 3D](https://github.com/saideeksha19/ecostream-3d) | A 3D urban watershed digital twin designed for environmental risk analysis and scenario simulation. |
+| [Raksha AI](https://github.com/saideeksha19/raksha-ai) | An offline-first emergency assistance and preparedness application. |
+| [AeroBlind-AI](https://github.com/saideeksha19/AeroBlind-AI) | Uses machine learning and Sentinel-2 imagery to reconstruct atmospheric pollution patterns. |
+| [PayPilot](https://github.com/saideeksha19/PayPilot) | A purchasing approval platform combining AI agents, policy rules, and PayPal Sandbox payments. |
+| [LUMO+](https://github.com/saideeksha19/lumo-plus) | A productivity application that helps plan tasks around energy, focus, and available time. |
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming & Databases**
+- **Programming Languages:** Python, TypeScript, JavaScript, SQL
+- **Frontend Development:** React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend Development:** FastAPI, Flask, Node.js, Express
+- **AI and Machine Learning:** Machine learning fundamentals, generative AI, large language models, data analysis
+- **Databases:** SQLite
+- **Developer Tools:** Git, GitHub, VS Code
 
-- Python, SQL
+---
 
-**Frontend Development**
+## 💼 Internship Experience
 
-- HTML, CSS, React, Next.js, Tailwind CSS
-
-**Backend Development**
-
-- Flask, FastAPI, Node.js
-
-**AI & Machine Learning**
-
-- Machine Learning Fundamentals
-- Generative AI Fundamentals
-- Large Language Models
-- Data Analysis
-
-**Tools & Platforms**
-
-- Git, GitHub, VS Code, SQLite
+- **Data Analytics Intern** – Unlox, in collaboration with FinSentails | October 2026
+- **AI Intern** – Pinnacle Labs | August – September 2026
+- **Cybersecurity Intern** – IncodeVision | August – September 2026
+- **Full-Stack Development Intern** – Thiranex | July – August 2026
+- **UI/UX Design Intern** – Codomax Digital Solutions | 2026
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Engineering – Computer Science and Engineering (AI & ML)**
+**Bachelor of Engineering in Computer Science and Engineering (AI and ML)**
 
 Dr. T. Thimmaiah Institute of Technology
 
 - Expected Graduation: 2027
-- CGPA: 8.55 / 10 (through 6th semester)
+- CGPA: **8.55 / 10** (through 6th semester)
 
 ---
 
-## 🏆 Achievements & Experience
+## 🏆 Achievements
 
 - **Special Mention** – IEEE Global Hackathon 2026, OneAquaHealth / EcoStream 3D.
-- **Second Prize** – LatticeLink.
+- **Second Prize** – Intra-College Project Expo 2026, for LatticeLink.
 - **Top 50** – DSH Hacks V2, CareTwin AI.
 - **Aspire Leaders Program** – Successfully completed Cohort 4.
-- Internship experience across AI, Data Analytics, Cybersecurity, Full-Stack Development and UI/UX Design.
-
----
-
-## 💡 Areas of Interest
-
-- Artificial Intelligence and Machine Learning
-- Generative AI and Intelligent Systems
-- Full-Stack Application Development
-- Data-Driven Problem Solving
-- Building technology for real-world impact
 
 ---
 
 ## 🌐 Connect With Me
 
-LinkedIn:[linkedin.com/in/saideeksha-d-a033672a5](https://www.linkedin.com/in/saideeksha-d-a033672a5/)
+**LinkedIn:** [https://www.linkedin.com/in/sai-deeksha-d-a033672a5/](https://www.linkedin.com/in/sai-deeksha-d-a033672a5/)
 
-Devpost: [devpost.com/saideekshad19](https://devpost.com/saideekshad19)
+**Devpost:** [https://devpost.com/saideekshad19](https://devpost.com/saideekshad19)
 
-Email: [saideekshad19@gmail.com](mailto:saideekshad19@gmail.com)
+**Email:** [saideekshad19@gmail.com](mailto:saideekshad19@gmail.com)
 
+---
