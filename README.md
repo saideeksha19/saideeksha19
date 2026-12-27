@@ -1,4 +1,4 @@
-# Hi, I'm Sai Deeksha D. 👋
+# Hi, I'm Sai Deeksha D
 
 ### AI & ML Enthusiast | Full-Stack Developer | CSE Student '27
 
@@ -83,16 +83,9 @@ Dr. T. Thimmaiah Institute of Technology
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/saideeksha-d-a033672a5/](https://www.linkedin.com/in/saideeksha-d-a033672a5/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://devpost.com/saideekshad19](https://devpost.com/saideekshad19)">     \<img src="[https://img.shields.io/badge/Devpost-Projects%20%26%20Hackathons-003E54?style=for-the-badge&logo=devpost&logoColor=white](https://img.shields.io/badge/Devpost-Projects%20%26%20Hackathons-003E54?style=for-the-badge\&logo=devpost\&logoColor=white)" alt="Devpost"/>   \</a>   \<a href="[https://github.com/saideeksha19](https://github.com/saideeksha19)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+LinkedIn:[linkedin.com/in/saideeksha-d-a033672a5](https://www.linkedin.com/in/saideeksha-d-a033672a5/)
 
-\<p align="center">   \<a href="mailto\:saideekshad19\@gmail.com">✉️ saideekshad19\@gmail.com\</a> \</p>
+Devpost: [devpost.com/saideekshad19](https://devpost.com/saideekshad19)
 
-\<p align="center">
-&#x20; Open to collaboration, internships and opportunities in AI/ML and software development.
-\</p>
+Email: [saideekshad19@gmail.com](mailto:saideekshad19@gmail.com)
 
----
-
-\<p align="center">
-&#x20; \<i>Rooted in curiosity. Growing through challenges. Creating with purpose.\</i>
-\</p>
